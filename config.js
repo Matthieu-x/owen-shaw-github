@@ -8,7 +8,7 @@ export default {
   sesion: './sesion',
   supabase: {
     url: 'https://iwnlskcmdomvsjyhrsvx.supabase.co',
-    key: 'sb_secret_53fwE-Lbq5xV94N7MBAn5w_NoMHVBCr'
+    key: 'sb_secret_36km-CJHVjQejR2y8XK3CQ_ucxhIo0M'
   },
   banco: {
     nombre: 'Banco Internacional',
